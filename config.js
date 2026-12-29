@@ -8,5 +8,5 @@
  * 2. Salin URL Web App yang berakhiran "/exec" lalu tempelkan di API_URL di bawah.
  */
 window.APP_CONFIG = {
-  API_URL: ''
+  API_URL: 'https://script.google.com/macros/s/AKfycbwOY_-bPgKLdfMj-T43WEJ0VOKXBFpN10Gn5tDU9szDtOW0LHFINZ-gFH4LXXhyCv1-1g/exec'
 };
